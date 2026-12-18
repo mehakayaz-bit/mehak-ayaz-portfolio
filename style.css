@@ -484,11 +484,25 @@ body {
   .current-tag { margin-left: 0; }
   .footer { flex-direction: column; text-align: center; }
 }
+/* Profile Picture - Final Styling */
+
 .profile-photo {
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    object-fit: cover;
-    display: block;
-    margin: 20px auto;
+    width: 150px !important;
+    height: 150px !important;
+    min-width: 150px;
+    max-width: 150px;
+    overflow: hidden !important;
+    border-radius: 50% !important;
+    margin: 0 auto 25px !important;
+    display: block !important;
+    flex-shrink: 0;
+}
+
+.profile-photo img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    display: block !important;
 }
