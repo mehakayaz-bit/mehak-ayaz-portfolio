@@ -484,107 +484,18 @@ body {
   .current-tag { margin-left: 0; }
   .footer { flex-direction: column; text-align: center; }
 }
-/* Profile Picture - Final Styling */
-
 .profile-photo {
-    width: 150px !important;
-    height: 150px !important;
-    min-width: 150px;
-    max-width: 150px;
-    overflow: hidden !important;
-    border-radius: 50% !important;
-    margin: 0 auto 25px !important;
-    display: block !important;
-    flex-shrink: 0;
-}
-
-.profile-photo img {
-    width: 100% !important;
-    height: 100% !important;
-    max-width: 100% !important;
-    object-fit: cover !important;
-    border-radius: 50% !important;
-    display: block !important;
-}
-/* FINAL PROFILE IMAGE FIX */
-
-.hero-container .profile-photo {
-    width: 120px !important;
-    height: 120px !important;
-    min-width: 120px !important;
-    max-width: 120px !important;
-    margin: 20px auto !important;
-    overflow: hidden !important;
-    border-radius: 50% !important;
-    flex: 0 0 120px !important;
-    display: block !important;
-}
-
-.hero-container .profile-photo img {
-    width: 120px !important;
-    height: 120px !important;
-    object-fit: cover !important;
-    border-radius: 50% !important;
-    display: block !important;
-}
-.photo-card {
-    overflow: visible !important;
-    width: 100%;
-    min-width: 0;
-}
-
-.photo-caption {
-    width: 100%;
-    overflow: visible !important;
-    text-align: center;
-    white-space: normal;
-    position: relative;
-    z-index: 5;
-}
-
-.photo-label {
-    width: 100%;
-    overflow: visible !important;
-    text-align: center;
-}
-/* FINAL FIX - PROFILE NAME VISIBILITY */
-
-.photo-card {
-    overflow: visible !important;
-}
-
-.photo-caption,
-.photo-label {
-    width: 100% !important;
-    max-width: 100% !important;
-    text-align: center !important;
-    overflow: visible !important;
-    position: relative !important;
-    left: auto !important;
-    transform: none !important;
-    white-space: normal !important;
-    z-index: 5 !important;
-}
-
-.photo-caption *,
-.photo-label * {
-    text-align: center !important;
-    max-width: 100% !important;
-    overflow: visible !important;
-}
-.profile-photo {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  width: 300px;
+  height: 380px;
   margin: 0 auto;
+  overflow: hidden;
+  border-radius: 200px 200px 20px 20px;
 }
 
 .profile-photo img {
-  width: 280px;
-  height: 350px;
+  width: 100%;
+  height: 100%;
   object-fit: cover;
-  object-position: center;
-  border-radius: 200px 200px 20px 20px;
+  object-position: center top;
   display: block;
 }
-
