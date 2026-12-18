@@ -547,3 +547,28 @@ body {
     overflow: visible !important;
     text-align: center;
 }
+/* FINAL FIX - PROFILE NAME VISIBILITY */
+
+.photo-card {
+    overflow: visible !important;
+}
+
+.photo-caption,
+.photo-label {
+    width: 100% !important;
+    max-width: 100% !important;
+    text-align: center !important;
+    overflow: visible !important;
+    position: relative !important;
+    left: auto !important;
+    transform: none !important;
+    white-space: normal !important;
+    z-index: 5 !important;
+}
+
+.photo-caption *,
+.photo-label * {
+    text-align: center !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+}
