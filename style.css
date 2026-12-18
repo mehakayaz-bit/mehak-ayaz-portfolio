@@ -499,3 +499,12 @@ body {
   object-position: center top;
   display: block;
 }
+.photo-card img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+}
