@@ -506,3 +506,24 @@ body {
     border-radius: 50% !important;
     display: block !important;
 }
+/* FINAL PROFILE IMAGE FIX */
+
+.hero-container .profile-photo {
+    width: 120px !important;
+    height: 120px !important;
+    min-width: 120px !important;
+    max-width: 120px !important;
+    margin: 20px auto !important;
+    overflow: hidden !important;
+    border-radius: 50% !important;
+    flex: 0 0 120px !important;
+    display: block !important;
+}
+
+.hero-container .profile-photo img {
+    width: 120px !important;
+    height: 120px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    display: block !important;
+}
