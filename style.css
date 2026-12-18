@@ -508,3 +508,50 @@ body {
   display: block;
   margin: 20px auto;
 }
+/* ===== FINAL CODE - SAB THEEK ===== */
+* { box-sizing: border-box; }
+body { overflow-x: hidden; }
+
+.photo-card {
+  width: 100% !important;
+  max-width: 420px !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  padding: 30px 20px !important;
+  text-align: center !important;
+  overflow: hidden !important;
+}
+
+.photo-card img {
+  width: 240px !important;
+  height: 240px !important;
+  max-width: 80% !important;
+  object-fit: cover !important;
+  object-position: center top !important;
+  border-radius: 50% !important;
+  display: block !important;
+  margin: 0 auto 15px auto !important;
+}
+
+.photo-caption, .photo-caption h3 {
+  position: static !important;
+  transform: none !important;
+  margin: 10px 0 0 0 !important;
+  font-size: clamp(24px, 5vw, 36px) !important;
+  white-space: normal !important;
+  word-break: break-word !important;
+}
+
+@media (max-width: 900px) {
+  .about-section, .about-container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    padding: 20px !important;
+  }
+  .photo-card img {
+    width: 200px !important;
+    height: 200px !important;
+  }
+}
